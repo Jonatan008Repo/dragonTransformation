@@ -11,6 +11,8 @@
 		<link href="sweetalert/sweetalert2.css" rel="stylesheet" />
 		<script src="sweetalert/sweetalert2.js"></script>
 		<title>JUEGO DRAGÓN</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 		<meta
 			name="description"
 			content="
@@ -41,6 +43,7 @@
 					id="btnInicio"
 					src="images/INICIAR.png"
 					class="btn-Inicio" />
+				<p class="press-start-text">PRESS START</p>
 			</div>
 			<div class="main">
 				<div class="row">
@@ -102,6 +105,10 @@
 							class="img-responsive"
 							width="600"
 							height="600"></canvas>
+						<canvas
+							id="overlay-canvas"
+							width="600"
+							height="600"></canvas>
 						<br />
 					</div>
 				</div>
@@ -153,7 +160,13 @@
 			<div class="row">
 				<div class="col-xs-1"></div>
 				<div class="col-xs-10">
-					<div class="historia"></div>
+					<div class="historia-panel" role="region" aria-label="Registro de vuelo">
+						<div class="historia-header">
+							<span>&#9876; REGISTRO DE VUELO</span>
+							<span id="hist-counter">[&#9733; 0]</span>
+						</div>
+						<div class="historia" aria-live="polite" aria-atomic="false"></div>
+					</div>
 				</div>
 				<div class="col-xs-1"></div>
 			</div>
